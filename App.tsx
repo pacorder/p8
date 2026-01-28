@@ -1,12 +1,12 @@
 
-import React, { useState, useMemo } from 'react';
-import { CONTENT, PRINCIPLES, DOMAINS, FOCUS_AREAS, QUESTIONS } from './constants';
-import { Language, Question } from './types';
-import Navbar from './components/Navbar';
-import Landing from './components/Landing';
-import DomainSection from './components/DomainSection';
-import Quiz from './components/Quiz';
-import Footer from './components/Footer';
+import React, { useState } from 'react';
+import { CONTENT, PRINCIPLES, DOMAINS, FOCUS_AREAS, QUESTIONS } from './constants.tsx';
+import { Language } from './types.ts';
+import Navbar from './components/Navbar.tsx';
+import Landing from './components/Landing.tsx';
+import DomainSection from './components/DomainSection.tsx';
+import Quiz from './components/Quiz.tsx';
+import Footer from './components/Footer.tsx';
 
 const App: React.FC = () => {
   const [lang, setLang] = useState<Language>('es');

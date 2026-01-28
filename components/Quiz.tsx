@@ -1,7 +1,7 @@
 
-import React, { useState, useEffect } from 'react';
-import { AppContent, Language, Question } from '../types';
-import { QUESTIONS } from '../constants';
+import React, { useState } from 'react';
+import { AppContent, Language } from '../types.ts';
+import { QUESTIONS } from '../constants.tsx';
 
 interface QuizProps {
   content: AppContent;
@@ -95,7 +95,7 @@ const Quiz: React.FC<QuizProps> = ({ content, lang, category, categories, onSele
   }
 
   const q = questions[currentIdx];
-  const progress = ((currentIdx + 1) / questions.length) * 100;
+  const progress = questions.length > 0 ? ((currentIdx + 1) / questions.length) * 100 : 0;
 
   return (
     <div className="max-w-3xl mx-auto py-12 px-6">
