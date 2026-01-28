@@ -1,5 +1,5 @@
 
-import { AppContent, Principle, Domain, FocusArea, Question } from './types';
+import { AppContent, Principle, Domain, FocusArea, Question } from './types.ts';
 
 export const CONTENT: Record<'en' | 'es', AppContent> = {
   en: {

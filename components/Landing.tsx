@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { AppContent, Principle, FocusArea } from '../types';
+import { AppContent, Principle, FocusArea } from '../types.ts';
 
 interface LandingProps {
   content: AppContent;

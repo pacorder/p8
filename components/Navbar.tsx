@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { AppContent, Language } from '../types';
+import { AppContent, Language } from '../types.ts';
 
 interface NavbarProps {
   content: AppContent;

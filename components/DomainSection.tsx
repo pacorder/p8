@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { AppContent, Domain } from '../types';
+import { AppContent, Domain } from '../types.ts';
 
 interface DomainSectionProps {
   content: AppContent;
